@@ -1,0 +1,15 @@
+<!-- ... Modals & Scripts ... -->
+<div class="modal-overlay" id="upload-modal">
+    <div class="modal">
+        <div class="modal-header"><h3>Déposer un document</h3>
+            <button id="close-modal-button" (click)="closeModal()">&times;</button>
+        </div>
+        <div class="modal-body">
+            <input accept="application/pdf" [multiple]="true" class="block w-full text-sm border border-gray-300 rounded-md p-2" type="file" (change)="uploadDocument($event)">
+        </div>
+        <div class="modal-footer">
+            <button class="button-secondary" id="cancel-upload-button" (click)="closeModal()">Annuler</button>
+            <button class="action-button" id="submit-upload-button" (click)="submitDocument()" [disabled]="!isReadyToSubmit()">Déposer</button>
+        </div>
+    </div>
+</div>

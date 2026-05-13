@@ -1,0 +1,14 @@
+{
+	"data": {
+		"token": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMDAwMSIsImlhdCI6MTc3NDE3ODUxNywiZXhwIjoxNzc1MDQyNTE3fQ.pscyM_GrKUlWlbG69g5wR36P1676pJ_C8ZYJ1XhxVFO5xTwlLCyl2_DFu064qQ0F80ggC7bgnl0y0mMs3ds6Jg",
+		"refreshToken": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiIxMDAwMSIsImlhdCI6MTc3NDE3ODUxOCwiZXhwIjoxNzgwMjI2NTE4fQ.j12kuaEPzsW69w3eNu-H7TUw8bqXAf9BBH5gLYbVwzyBN-t7keF4cBVnY1MKo05eC5FVElqJJaOzse14lBJKuw",
+		"user": {
+			"role": "ADMIN",
+			"matricule": 10001,
+			"lastName": "Admin",
+			"firstName": "Sudo"
+		}
+	},
+	"message": "Login successful",
+	"type": "SUCCESS"
+}

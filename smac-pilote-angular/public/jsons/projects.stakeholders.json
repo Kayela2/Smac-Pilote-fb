@@ -1,0 +1,74 @@
+[
+    {
+        "projectID": 1,
+        "typePole":"BUREAU DE CONTRÔLE",
+        "numSAP": 11101,
+        "fullName": "Person 1",
+        "mail": "person1@gmail.com",
+        "phone": "01 09 09 09 09",
+        "address": "Address 1"
+    },
+    {
+        "projectID": 1,
+        "typePole": "OPX",
+        "numSAP": 11102,
+        "fullName": "Person 2",
+        "mail": "person2@gmail.com",
+        "phone": "01 09 09 09 10",
+        "address": "Address 2"
+    },
+    {
+        "projectID": 1,
+        "typePole": "COORDINATEUR",
+        "numSAP": 11103,
+        "fullName": "Person 3",
+        "mail": "person3@gmail.com",
+        "phone": "01 09 09 09 11",
+        "address": "Address 3"
+    },
+    {
+        "projectID": 2,
+        "typePole": "DESTINATAIRE",
+        "numSAP": 11104,
+        "fullName": "Person 4",
+        "mail": "person4@gmail.com",
+        "phone": "01 09 09 09 12",
+        "address": "Address 4"
+    },
+    {
+        "projectID": 2,
+        "typePole": "MOE EXE",
+        "numSAP": 11105,
+        "fullName": "Person 5",
+        "mail": "person5@gmail.com",
+        "phone": "01 09 09 09 13",
+        "address": "Address 5"
+    },
+    {
+        "projectID": 3,
+        "typePole": "ENTREPRISE GENERALE",
+        "numSAP": 11106,
+        "fullName": "Person 6",
+        "mail": "person6@gmail.com",
+        "phone": "01 09 09 09 14",
+        "address": "Address 6"
+    },
+    {
+        "projectID": 3,
+        "typePole": "BE ETUDES",
+        "numSAP": 11107,
+        "fullName": "Person 7",
+        "mail": "person7@gmail.com",
+        "phone": "01 09 09 09 15",
+        "address": "Address 7"
+    },
+    {
+        "projectID": 3,
+        "typePole": "ECONOMISTE",
+        "numSAP": 11108,
+        "fullName": "Person 7",
+        "mail": "person7@gmail.com",
+        "phone": "01 09 09 09 15",
+        "address": "Address 7"
+    }
+]

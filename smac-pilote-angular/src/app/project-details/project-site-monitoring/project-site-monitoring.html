@@ -1,0 +1,1231 @@
+<!-- TAB 2: SUIVI DE CHANTIER -->
+<div class="project-tab-content" id="tab-content-chantier">
+    <div class="phase-navigation">
+        <div class="phase-step" [class.active]="phaseStep === 1" [class.completed]="phaseStep > 1" (click)="phaseStep = 1"
+             [attr.data-phase]="'transfert'">
+            <div class="phase-step-icon">1</div>
+            <div class="phase-step-text">TRANSFERT</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 2" [class.completed]="phaseStep > 2" (click)="phaseStep = 2" [attr.data-phase]="'etude'">
+            <div class="phase-step-icon">2</div>
+            <div class="phase-step-text">ÉTUDE EXE</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 3" [class.completed]="phaseStep > 3" (click)="phaseStep = 3"
+             [attr.data-phase]="'suivi-visas'">
+            <div class="phase-step-icon">3</div>
+            <div class="phase-step-text">VISAS</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 4" [class.completed]="phaseStep > 4" (click)="phaseStep = 4" [attr.data-phase]="'bte'">
+            <div class="phase-step-icon">4</div>
+            <div class="phase-step-text">BTE</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 5" [class.completed]="phaseStep > 5" (click)="phaseStep = 5"
+             [attr.data-phase]="'preparation'">
+            <div class="phase-step-icon">5</div>
+            <div class="phase-step-text">PRÉPARATION</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 6" [class.completed]="phaseStep > 6" (click)="phaseStep = 6"
+             [attr.data-phase]="'lancement-travaux'">
+            <div class="phase-step-icon">6</div>
+            <div class="phase-step-text">LANCEMENT TRAVAUX</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 7" [class.completed]="phaseStep > 7" (click)="phaseStep = 7"
+             [attr.data-phase]="'suivi-chantier'">
+            <div class="phase-step-icon">7</div>
+            <div class="phase-step-text">SUIVI EXE</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 8" [class.completed]="phaseStep > 8" (click)="phaseStep = 8"
+             [attr.data-phase]="'reception'">
+            <div class="phase-step-icon">8</div>
+            <div class="phase-step-text">RECEPTION TRAVAUX</div>
+        </div>
+        <div class="phase-step" [class.active]="phaseStep === 9" [class.completed]="phaseStep > 9" (click)="phaseStep = 9" [attr.data-phase]="'cloture'">
+            <div class="phase-step-icon">9</div>
+            <div class="phase-step-text">CLOTURE AFFAIRE</div>
+        </div>
+    </div>
+    @if (phaseStep === 1) {
+        <!-- STEP 1: TRANSFERT -->
+        <div class="phase-content" id="phase-content-transfert">
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">TRANSFERT
+                    D'AFFAIRES</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="mt-6 p-4 border border-gray-300 rounded-lg bg-white">
+                    <h4 class="font-semibold text-gray-700 mb-3">Documents transférés du DSA</h4>
+                    <div class="overflow-x-auto mt-4">
+                        <table class="dsa-document-table">
+                            <thead>
+                            <tr>
+                                <th>Nom du document</th>
+                                <th>Caractère</th>
+                                <th>Statut</th>
+                                <th>Date de Dépôt</th>
+                                <th>Action</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td>Dossier initial</td>
+                                <td><select
+                                    class="w-full p-2 border border-gray-300 rounded-md bg-white text-sm focus:ring-red-500 focus:border-red-500">
+                                    <option selected value="obligatoire">Obligatoire</option>
+                                    <option value="optionnel">Optionnel</option>
+                                </select></td>
+                                <td><span class="status-badge valid">Déposé</span></td>
+                                <td>20/07/2025</td>
+                                <td>
+                                    <button class="action-button-small">Voir</button>
+                                </td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3 class="text-xl font-semibold">Définition des pièces OBLIGATOIRES</h3>
+                <div class="document-checklist-container">
+                    <div class="document-checklist-group" data-target-table="table-body-etude">
+                        <h4>ÉTUDE D'EXÉCUTION</h4>
+                        <div class="document-checklist-item"><input id="doc-ordre-fabrication"
+                                                                    type="checkbox"><label
+                            for="doc-ordre-fabrication">Ordre de fabrication / nomenclature</label></div>
+                        <div class="document-checklist-item"><input id="doc-descentes-charge"
+                                                                    type="checkbox"><label
+                            for="doc-descentes-charge">Descentes de charge</label></div>
+                        <div class="document-checklist-item"><input id="doc-sous-traitance"
+                                                                    type="checkbox"><label
+                            for="doc-sous-traitance">Sous-traitance (dossier, demande, devis...)</label></div>
+                        <div class="document-checklist-item"><input id="doc-formulaire-agrement"
+                                                                    type="checkbox"><label
+                            for="doc-formulaire-agrement">Formulaire Demande d'agrément + générer
+                            avenant</label></div>
+                        <div class="document-checklist-item"><input id="doc-calepinages" type="checkbox"><label
+                            for="doc-calepinages">Calepinages</label></div>
+                        <div class="document-checklist-item"><input id="doc-gestion-acces"
+                                                                    type="checkbox"><label
+                            for="doc-gestion-acces">Gestion des accès (identifiants, demande de
+                            badge...)</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="document-checklist-group" data-target-table="table-body-preparation">
+                        <h4>PRÉPARATION DE CHANTIER CDT</h4>
+                        <div class="document-checklist-item"><input id="doc-plan-prevention"
+                                                                    type="checkbox"><label
+                            for="doc-plan-prevention">Plan de prévention</label></div>
+                        <div class="document-checklist-item"><input id="doc-apri" type="checkbox"><label
+                            for="doc-apri">APRI</label></div>
+                        <div class="document-checklist-item"><input id="doc-notice-epi" type="checkbox"><label
+                            for="doc-notice-epi">Notice EPI</label></div>
+                        <div class="document-checklist-item"><input id="doc-dt-dict" type="checkbox"><label
+                            for="doc-dt-dict">DT/DICT</label></div>
+                        <div class="document-checklist-item"><input id="doc-paq-soged" type="checkbox"><label
+                            for="doc-paq-soged">PAQ / SOGED</label></div>
+                        <div class="document-checklist-item"><input id="doc-etat-lieux-cdt"
+                                                                    type="checkbox"><label
+                            for="doc-etat-lieux-cdt">Etat des lieux (= reportage photos)</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="document-checklist-group" data-target-table="table-body-lancement">
+                        <h4>LANCEMENT DE TRAVAUX</h4>
+                        <div class="document-checklist-item"><input id="doc-pv-reception-lt"
+                                                                    type="checkbox"><label
+                            for="doc-pv-reception-lt">PV de réception</label></div>
+                        <div class="document-checklist-item"><input id="doc-plans-annotes"
+                                                                    type="checkbox"><label
+                            for="doc-plans-annotes">Plans de chantier annotés</label></div>
+                        <div class="document-checklist-item"><input id="doc-planning-chantier"
+                                                                    type="checkbox"><label
+                            for="doc-planning-chantier">Planning chantier</label></div>
+                        <div class="document-checklist-item"><input id="doc-planning-livraison"
+                                                                    type="checkbox"><label
+                            for="doc-planning-livraison">Planning de livraison</label></div>
+                        <div class="document-checklist-item"><input id="doc-controle-auto"
+                                                                    type="checkbox"><label
+                            for="doc-controle-auto">Contrôle / Autocontrôle</label></div>
+                        <div class="document-checklist-item"><input id="doc-planning-travaux-jour"
+                                                                    type="checkbox"><label
+                            for="doc-planning-travaux-jour">Planning travaux à jour</label></div>
+                        <div class="document-checklist-item"><input id="doc-pv-mise-eau-lt"
+                                                                    type="checkbox"><label
+                            for="doc-pv-mise-eau-lt">PV de mise en eau</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="document-checklist-group" data-target-table="table-body-suivi">
+                        <h4>SUIVI DE L'EXÉCUTION</h4>
+                        <div class="document-checklist-item"><input id="doc-remontees-nc" type="checkbox"><label
+                            for="doc-remontees-nc">Remontées de NC / aléas</label></div>
+                        <div class="document-checklist-item"><input id="doc-courriers-echanges"
+                                                                    type="checkbox"><label
+                            for="doc-courriers-echanges">Courriers / Echanges</label></div>
+                        <div class="document-checklist-item"><input id="doc-ordres-services"
+                                                                    type="checkbox"><label
+                            for="doc-ordres-services">Ordres de services</label></div>
+                        <div class="document-checklist-item"><input id="doc-suivi-depenses"
+                                                                    type="checkbox"><label
+                            for="doc-suivi-depenses">Suivi des dépenses</label></div>
+                        <div class="document-checklist-item"><input id="doc-gestion-stocks"
+                                                                    type="checkbox"><label
+                            for="doc-gestion-stocks">Gestion des stocks</label></div>
+                        <div class="document-checklist-item"><input id="doc-pv-opr-suivi-exe"
+                                                                    type="checkbox"><label
+                            for="doc-pv-opr-suivi-exe">PV d'OPR</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="document-checklist-group" data-target-table="table-body-reception">
+                        <h4>RÉCEPTION DE TRAVAUX</h4>
+                        <div class="document-checklist-item"><input id="doc-suivi-opr" type="checkbox"><label
+                            for="doc-suivi-opr">Suivi des OPR</label></div>
+                        <div class="document-checklist-item"><input id="doc-suivi-reserves-mo"
+                                                                    type="checkbox"><label
+                            for="doc-suivi-reserves-mo">Suivi des réserves MO</label></div>
+                        <div class="document-checklist-item"><input id="doc-quitus" type="checkbox"><label
+                            for="doc-quitus">Quitus</label></div>
+                        <div class="document-checklist-item"><input id="doc-contrat-entretien-rt"
+                                                                    type="checkbox"><label
+                            for="doc-contrat-entretien-rt">Contrat d'entretien</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="document-checklist-group" data-target-table="table-body-cloture">
+                        <h4>CLÔTURE DE L'AFFAIRE</h4>
+                        <div class="document-checklist-item"><input id="doc-rex" type="checkbox"><label
+                            for="doc-rex">REX</label></div>
+                        <div class="document-checklist-item"><input id="doc-certificats-capacite-ca"
+                                                                    type="checkbox"><label
+                            for="doc-certificats-capacite-ca">Certificats de capacité</label></div>
+                        <div class="mt-3 pt-3 border-t border-gray-200">
+                            <div class="flex gap-2"><input
+                                class="add-piece-input flex-grow p-2 border border-gray-300 rounded-md shadow-sm sm:text-sm focus:border-red-500 focus:ring-red-500"
+                                placeholder="Autre pièce..."
+                                type="text">
+                                <button
+                                    class="add-piece-button px-3 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 text-sm font-medium"
+                                    title="Ajouter une pièce"
+                                    type="button">+
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 2) {
+        <!-- STEP 2: ETUDE EXE -->
+        <div class="phase-content" id="phase-content-etude">
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">ÉTUDE
+                    D'EXÉCUTION</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="mt-6 p-4 border border-gray-300 rounded-lg bg-white">
+                    <h4 class="font-semibold text-gray-700 mb-3">Documents échangés avec le BE Méthode</h4>
+                    <div class="overflow-x-auto">
+                        <table class="deposit-document-table">
+                            <thead>
+                            <tr>
+                                <th>Nom du document</th>
+                                <th>Déposé par</th>
+                                <th>Date de dépôt</th>
+                                <th>Statut</th>
+                                <th>Action</th>
+                            </tr>
+                            </thead>
+                            <tbody id="table-body-etude">
+                            <tr>
+                                <td>Plan de ferraillage - V1</td>
+                                <td>Jean Dupont</td>
+                                <td>02/08/2025</td>
+                                <td><span class="status-badge valid">VALIDÉ</span></td>
+                                <td>
+                                    <button class="action-button-small">Voir</button>
+                                </td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">Gestion
+                    des
+                    Documents d'Étude</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="file-explorer-container">
+                    <ul class="tree">
+                        <li class="tree-item open">
+                            <div class="tree-header">
+                                <svg class="tree-toggle w-4 h-4" fill="none" stroke="currentColor"
+                                     viewBox="0 0 24 24">
+                                    <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"
+                                          stroke-width="2"></path>
+                                </svg>
+                                <svg class="tree-icon w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 6a2 2 0 012-2h5l2 2h5a2 2 0 01-2 2H4a2 2 0 01-2-2V6z"></path>
+                                </svg>
+                                <span>Plans d'Exécution</span></div>
+                            <ul class="tree-nested"></ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 3) {
+        <!-- STEP 3: VISAS -->
+        <div class="phase-content" id="phase-content-suivi-visas">
+            <div class="section-card">
+                <div class="flex justify-between items-center"><h3 class="text-xl font-semibold">Tableau de
+                    suivi
+                    des visas</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto mt-4">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Document</th>
+                            <th>Statut Général</th>
+                            <th>Prochaine Échéance</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Plans Structure R+1</td>
+                            <td><span class="status-badge in-progress">En cours</span></td>
+                            <td>10/09/2025</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="section-card">
+                <div class="flex justify-between items-center"><h3 class="text-xl font-semibold">Visas</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto mt-4">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Nom du document</th>
+                            <th>Statut</th>
+                            <th>Validateur</th>
+                            <th>Dernière MàJ</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Note de calcul thermique</td>
+                            <td><span class="status-badge pending">À valider</span></td>
+                            <td>Bureau de Contrôle</td>
+                            <td>01/09/2025</td>
+                            <td>
+                                <button class="action-button-small">Relancer</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 4) {
+        <!-- STEP 4: BTE -->
+        <div class="phase-content" id="phase-content-bte">
+            <div class="budget-form-section">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4 text-center">BUDGET TECHNIQUE
+                    D'EXÉCUTION</h3>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Répartition des dépenses</h4>
+                <div class="overflow-x-auto mb-6">
+                    <table class="budget-table">
+                        <thead>
+                        <tr>
+                            <th class="align-bottom" rowspan="2">Postes de coûts</th>
+                            <th class="text-center" colspan="2">BTE</th>
+                            <th class="text-center" colspan="2">Déboursé du devis commercial</th>
+                            <th class="text-center" colspan="2">Gains ou pertes en déboursé</th>
+                        </tr>
+                        <tr>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>ST MOYEN</td>
+                            <td class="bg-input-red"><input type="text" value="15,000.00"></td>
+                            <td class="calculated">15.0%</td>
+                            <td><input readonly type="text" value="14,000.00"></td>
+                            <td class="calculated">14.0%</td>
+                            <td class="calculated">-1,000.00 €</td>
+                            <td class="calculated">-1.0%</td>
+                        </tr>
+                        <tr>
+                            <td>ST COMPETENCE</td>
+                            <td class="bg-input-red"><input type="text" value="10,000.00"></td>
+                            <td class="calculated">10.0%</td>
+                            <td><input readonly type="text" value="11,000.00"></td>
+                            <td class="calculated">11.0%</td>
+                            <td class="calculated">1,000.00 €</td>
+                            <td class="calculated">1.0%</td>
+                        </tr>
+                        <tr>
+                            <td>MAIN D'OEUVRE</td>
+                            <td class="bg-input-red"><input type="text" value="25,000.00"></td>
+                            <td class="calculated">25.0%</td>
+                            <td><input readonly type="text" value="25,000.00"></td>
+                            <td class="calculated">25.0%</td>
+                            <td class="calculated">0.00 €</td>
+                            <td class="calculated">0.0%</td>
+                        </tr>
+                        <tr>
+                            <td>FOURNITURES</td>
+                            <td class="bg-input-red"><input type="text" value="30,000.00"></td>
+                            <td class="calculated">30.0%</td>
+                            <td><input readonly type="text" value="32,000.00"></td>
+                            <td class="calculated">32.0%</td>
+                            <td class="calculated">2,000.00 €</td>
+                            <td class="calculated">2.0%</td>
+                        </tr>
+                        <tr>
+                            <td>MATERIEL</td>
+                            <td class="bg-input-red"><input type="text" value="5,000.00"></td>
+                            <td class="calculated">5.0%</td>
+                            <td><input readonly type="text" value="5,000.00"></td>
+                            <td class="calculated">5.0%</td>
+                            <td class="calculated">0.00 €</td>
+                            <td class="calculated">0.0%</td>
+                        </tr>
+                        <tr>
+                            <td>ETUDES TECHNIQUES</td>
+                            <td class="bg-input-red"><input type="text" value="2,000.00"></td>
+                            <td class="calculated">2.0%</td>
+                            <td><input readonly type="text" value="2,000.00"></td>
+                            <td class="calculated">2.0%</td>
+                            <td class="calculated">0.00 €</td>
+                            <td class="calculated">0.0%</td>
+                        </tr>
+                        <tr>
+                            <td>AUTRES DEPENSES</td>
+                            <td class="bg-input-red"><input type="text" value="1,000.00"></td>
+                            <td class="calculated">1.0%</td>
+                            <td><input readonly type="text" value="1,000.00"></td>
+                            <td class="calculated">1.0%</td>
+                            <td class="calculated">0.00 €</td>
+                            <td class="calculated">0.0%</td>
+                        </tr>
+                        </tbody>
+                        <tfoot class="font-bold">
+                        <tr class="border-t-2 border-gray-300">
+                            <td>Total déboursé</td>
+                            <td class="calculated">88,000.00 €</td>
+                            <td class="calculated">88.0%</td>
+                            <td class="calculated">90,000.00 €</td>
+                            <td class="calculated">90.0%</td>
+                            <td class="calculated">-2,000.00 €</td>
+                            <td class="calculated">-2.0%</td>
+                        </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Marge Brute</h4>
+                <div class="overflow-x-auto mb-6">
+                    <table class="budget-table">
+                        <thead>
+                        <tr>
+                            <th></th>
+                            <th class="text-center">BTE</th>
+                            <th class="text-center">Réalisé</th>
+                            <th class="text-center">Devis Commercial</th>
+                            <th class="text-center">Écart</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Prix de vente (€)</td>
+                            <td class="bg-input-red"><input type="text" value="100,000.00"></td>
+                            <td class="bg-input-yellow"><input readonly type="text" value="100,000.00"></td>
+                            <td><input class="bg-gray-100" readonly type="text" value="100,000.00"></td>
+                            <td class="calculated text-center">0.00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Marge brute (€)</td>
+                            <td class="bg-input-yellow"><input readonly type="text" value="12,000.00"></td>
+                            <td class="bg-input-yellow"><input readonly type="text" value="10,000.00"></td>
+                            <td><input class="bg-gray-100" readonly type="text" value="10,000.00"></td>
+                            <td class="calculated text-center">2,000.00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Marge brute (%)</td>
+                            <td class="bg-input-yellow"><input readonly type="text" value="12.0%"></td>
+                            <td class="bg-input-yellow"><input readonly type="text" value="10.0%"></td>
+                            <td><input class="bg-gray-100" readonly type="text" value="10.0%"></td>
+                            <td class="calculated text-center">2.0%</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Versions du BTE</h4>
+                <div class="bte-versions-grid">
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT du marché signé :</label>
+                            <input class="bg-input-yellow" readonly type="text" value="100,000.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge commerciale = BUDGET INI :</label>
+                            <input class="bg-input-yellow" readonly type="text" value="10.0%">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Elements constitutifs de la mise à jour:</label>
+                            <textarea
+                                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring-red-500 sm:text-sm"
+                                rows="2">Ajustement main d'œuvre</textarea>
+                        </div>
+                    </div>
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT BUDGET VLD précédent :</label>
+                            <input class="bg-input-red" type="text" value="89,000.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge BUDGET VLD précédent :</label>
+                            <input class="bg-input-red" type="text" value="11.0%">
+                        </div>
+                    </div>
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT du marché Nouveau BUDGET VLD:</label>
+                            <input class="bg-input-yellow" readonly type="text" value="88,000.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge Brute Nouveau BUDGET VLD:</label>
+                            <input class="bg-input-yellow" readonly type="text" value="12.0%">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-end mt-6 gap-3">
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                    <button class="action-button open-modal-button">Demande de validation</button>
+                </div>
+            </div>
+            <div class="section-card"><h3 class="text-xl font-semibold mb-2">Objectifs</h3>
+                <div class="overflow-x-auto">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Objectif</th>
+                            <th>Tâche</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Objectif 1</td>
+                            <td>pose</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="section-card"><h3 class="text-xl font-semibold mb-2">Dépôt des Versions du BTE</h3>
+                <div class="flex justify-end mb-4">
+                    <button class="action-button open-modal-button">Déposer une nouvelle version</button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Version</th>
+                            <th>Déposé par</th>
+                            <th>Date</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>v1.0</td>
+                            <td>Nader</td>
+                            <td>01/08</td>
+                            <td>Validé</td>
+                            <td>Voir</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="section-card"><h3 class="text-xl font-semibold mb-4">Historique des Validations</h3>
+                <div class="overflow-x-auto">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Version</th>
+                            <th>Date</th>
+                            <th>Validateur</th>
+                            <th>Statut</th>
+                            <th>Com</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>V1</td>
+                            <td>01/08</td>
+                            <td>Directeur</td>
+                            <td>Approuvé</td>
+                            <td>OK</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 5) {
+        <!-- STEP 5: PREPARATION (INTEGRATION PPSPS DIRECTE) -->
+        <div class="phase-content" id="phase-content-preparation">
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">Suivi
+                    Documentaire du Lancement</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto mt-6">
+                    <table class="deposit-document-table">
+                        <thead>
+                        <tr>
+                            <th>Nom du document</th>
+                            <th>Déposé par</th>
+                            <th>Date de dépôt</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody id="table-body-preparation">
+                        <tr>
+                            <td>PPSPS signé</td>
+                            <td>Nader LGHACHI</td>
+                            <td>25/08/2025</td>
+                            <td><span class="status-badge valid">Reçu</span></td>
+                            <td>
+                                <button class="action-button-small">Voir</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- OUTIL PPSPS INTEGRE DIRECTEMENT -->
+            <div class="section-card border-l-4 border-l-red-800" id="ppsps-wizard-container">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800">Outil de Rédaction du PPSPS</h3>
+                    <div class="flex gap-2">
+                        <button class="button-secondary" id="ppsps-save-draft">Sauvegarder brouillon</button>
+                        <button class="action-button" id="ppsps-generate-pdf">Générer PDF</button>
+                    </div>
+                </div>
+
+                <!-- STEPPER NAVIGATION -->
+                <div class="ppsps-stepper">
+                    <div class="ppsps-step-indicator active" data-step="1">1. Intervenants</div>
+                    <div class="ppsps-step-indicator" data-step="2">2. Secours</div>
+                    <div class="ppsps-step-indicator" data-step="3">3. Sécurité / Hygiène</div>
+                    <div class="ppsps-step-indicator" data-step="4">4. Risques</div>
+                    <div class="ppsps-step-indicator" data-step="5">5. Annexes</div>
+                </div>
+
+                <!-- PPSPS STEPS CONTENT -->
+                <div class="ppsps-step-content" id="ppsps-step-1">
+                    <h4 class="text-lg font-semibold text-gray-700 mb-4 border-b pb-2">Identification des
+                        Intervenants</h4>
+                    <div class="ppsps-form-grid">
+                        <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                            <h5 class="font-semibold text-red-800 mb-3">Maître d'Ouvrage (MOA)</h5>
+                            <div class="space-y-3">
+                                <div><label class="block text-xs font-medium text-gray-500 uppercase">Raison
+                                    sociale</label><input class="w-full p-2 border rounded text-sm" type="text"
+                                                          value="Client Exemple S.A."></div>
+                            </div>
+                        </div>
+                        <!-- ... Other blocks ... -->
+                    </div>
+                </div>
+
+                <div class="ppsps-step-content hidden" id="ppsps-step-2"><h4
+                    class="text-lg font-semibold text-gray-700 mb-4 border-b pb-2">Secours</h4></div>
+                <div class="ppsps-step-content hidden" id="ppsps-step-3"><h4
+                    class="text-lg font-semibold text-gray-700 mb-4 border-b pb-2">Sécurité</h4></div>
+                <div class="ppsps-step-content hidden" id="ppsps-step-4"><h4
+                    class="text-lg font-semibold text-gray-700 mb-4 border-b pb-2">Risques (Analyse IA)</h4>
+                    <div class="mt-4 border-t pt-4">
+                        <button class="action-button-small flex items-center gap-2" id="analyze-risks-button"
+                                style="background-color: #0284c7;">✨ Synthèse IA des Risques
+                        </button>
+                        <div class="gemini-result-container mt-2" id="risks-analysis-result-container">
+                            <h4 id="risks-analysis-title">✨ Analyse de l'Assistant</h4>
+                            <div class="gemini-loader" id="risks-analysis-loader"></div>
+                            <div id="risks-analysis-result"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ppsps-step-content hidden" id="ppsps-step-5"><h4
+                    class="text-lg font-semibold text-gray-700 mb-4 border-b pb-2">Annexes</h4></div>
+
+                <!-- NAVIGATION BUTTONS -->
+                <div class="flex justify-between mt-8 pt-4 border-t border-gray-200">
+                    <button class="button-secondary invisible" id="ppsps-prev-btn">Précédent</button>
+                    <button class="action-button" id="ppsps-next-btn">Suivant</button>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 6) {
+        <!-- STEP 6: LANCEMENT -->
+        <div class="phase-content" id="phase-content-lancement-travaux">
+            <div class="section-card">
+                <h3 class="text-xl font-semibold mb-4">Bibliothèque de Documents pour Mobilité</h3>
+                <p class="text-sm text-gray-600 mb-4">Sélectionnez les documents du projet à synchroniser sur
+                    les
+                    tablettes des compagnons.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Documents de Sécurité -->
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-200">
+                        <h4 class="font-bold text-red-900 mb-3 flex items-center">
+                            <svg class="h-5 w-5 mr-2" fill="none" stroke="currentColor"
+                                 viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"/>
+                            </svg>
+                            Documents de Sécurité
+                        </h4>
+                        <ul class="space-y-2 text-sm text-gray-800">
+                            <li class="flex items-center"><input checked class="mr-2 accent-red-700"
+                                                                 type="checkbox"> PPSPS (Dernière version)
+                            </li>
+                            <li class="flex items-center"><input checked class="mr-2 accent-red-700"
+                                                                 type="checkbox"> Plan de Prévention
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-red-700" type="checkbox">
+                                Fiches
+                                de Données de Sécurité (FDS)
+                            </li>
+                            <li class="flex items-center"><input checked class="mr-2 accent-red-700"
+                                                                 type="checkbox"> Consignes d'urgence
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-red-700" type="checkbox">
+                                Liste
+                                SST / Sauveteurs
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-red-700" type="checkbox">
+                                Registre de sécurité
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Documents Techniques -->
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-bold text-blue-900 mb-3 flex items-center">
+                            <svg class="h-5 w-5 mr-2" fill="none" stroke="currentColor"
+                                 viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                                    stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="2"/>
+                            </svg>
+                            Documents Techniques
+                        </h4>
+                        <ul class="space-y-2 text-sm text-gray-800">
+                            <li class="flex items-center"><input checked class="mr-2 accent-blue-700"
+                                                                 type="checkbox"> Plans d'Exécution (Validés)
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-blue-700" type="checkbox">
+                                CCTP
+                                / Pièces écrites
+                            </li>
+                            <li class="flex items-center"><input checked class="mr-2 accent-blue-700"
+                                                                 type="checkbox"> Planning Chantier
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-blue-700" type="checkbox">
+                                DT /
+                                DICT
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-blue-700" type="checkbox">
+                                Calepinages
+                            </li>
+                            <li class="flex items-center"><input class="mr-2 accent-blue-700" type="checkbox">
+                                Carnet de détail
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3>PRÉPARATION DE CHANTIER</h3>
+                <div class="mt-4 p-4 border border-gray-300 rounded-lg bg-gray-50">
+                    <h4 class="font-semibold text-gray-700 mb-3">Affecter des fiches pour la mobilité</h4>
+                    <div class="select-assign-section">
+                        <div class="select-assign-box">
+                            <h4>Fiches disponibles</h4>
+                            <div class="select-assign-list">
+                                <div class="select-assign-item"><input type="checkbox"> <label>Fiche
+                                    Accueil</label>
+                                </div>
+                                <div class="select-assign-item"><input type="checkbox"> <label>Fiche Point
+                                    d'Arrêt</label></div>
+                                <div class="select-assign-item"><input type="checkbox"> <label>Fiche
+                                    Autocontrôle</label></div>
+                                <div class="select-assign-item"><input type="checkbox"> <label>Fiche APR</label>
+                                </div>
+                                <div class="select-assign-item"><input type="checkbox"> <label>Fiche
+                                    Suivi</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="select-assign-box">
+                            <h4>Fiches Affectées</h4>
+                            <div class="select-assign-list" id="assigned-list"></div>
+                        </div>
+                    </div>
+                    <div class="user-dropdown-container">
+                        <select class="user-dropdown">
+                            <option>Sélectionner un compagnon...</option>
+                            <option>Compagnon A</option>
+                            <option>Compagnon B</option>
+                        </select>
+                    </div>
+                    <button class="assign-button">Affecter les fiches</button>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">Documents
+                    de
+                    Lancement</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto mt-6">
+                    <table class="deposit-document-table">
+                        <thead>
+                        <tr>
+                            <th>Nom du document</th>
+                            <th>Déposé par</th>
+                            <th>Date de dépôt</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody id="table-body-lancement">
+                        <tr>
+                            <td>Planning initial.pdf</td>
+                            <td>Jean Dupont</td>
+                            <td>28/08/2025</td>
+                            <td><span class="status-badge valid">Validé</span></td>
+                            <td>
+                                <button class="action-button-small">Voir</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 7) {
+        <!-- STEP 7: SUIVI -->
+        <div class="phase-content" id="phase-content-suivi-chantier">
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">Suivi de
+                    l'Execution</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Nom du document</th>
+                            <th>Déposé par</th>
+                            <th>Date</th>
+                            <th>Statut</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody id="table-body-suivi">
+                        <tr>
+                            <td>Rapport Hebdo S35</td>
+                            <td>Nader LGHACHI</td>
+                            <td>05/09/2025</td>
+                            <td><span class="status-badge valid">Validé</span></td>
+                            <td>
+                                <button class="action-button-small">Voir</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 8) {
+        <!-- STEP 8: RECEPTION -->
+        <div class="phase-content" id="phase-content-reception">
+            <div class="section-card">
+                <div class="flex justify-between items-center"><h3 class="text-xl font-semibold">Suivi des
+                    Documents
+                    de Réception</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Document Attendu</th>
+                            <th>Statut</th>
+                            <th>Date</th>
+                            <th>Validation Client</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody id="table-body-reception">
+                        <tr>
+                            <td>PV de réception</td>
+                            <td><span class="status-badge pending">Attente</span></td>
+                            <td>-</td>
+                            <td>-</td>
+                            <td>
+                                <button class="action-button-small">Déposer</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    } @else if (phaseStep === 9) {
+        <!-- STEP 9: CLOTURE -->
+        <div class="phase-content" id="phase-content-cloture">
+            <div class="section-card">
+                <div class="flex justify-between items-center mb-4"><h3 class="text-xl font-semibold">Clôture de
+                    l'Affaire</h3>
+                    <button class="action-button open-modal-button">Ajouter un document</button>
+                </div>
+                <div class="overflow-x-auto mt-6">
+                    <table class="validation-table">
+                        <thead>
+                        <tr>
+                            <th>Document Final</th>
+                            <th>Statut</th>
+                            <th>Date de Dépôt</th>
+                            <th>Action</th>
+                        </tr>
+                        </thead>
+                        <tbody id="table-body-cloture">
+                        <tr>
+                            <td>Rapport final</td>
+                            <td><span class="status-badge pending">Attente</span></td>
+                            <td>-</td>
+                            <td>
+                                <button class="action-button-small">Déposer</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>DGD</td>
+                            <td><span class="status-badge pending">Attente</span></td>
+                            <td>-</td>
+                            <td>
+                                <button class="action-button-small">Déposer</button>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ENCART VALIDATION CLOTURE -->
+            <div class="section-card bg-green-50 border border-green-200">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-xl font-semibold text-green-900">Validation de la Clôture</h3>
+                    <span class="text-sm text-gray-500">Cette action est irréversible</span>
+                </div>
+                <div class="flex items-end gap-4">
+                    <div class="flex-grow">
+                        <label class="block text-sm font-medium text-green-800 mb-1">Date de clôture
+                            administrative</label>
+                        <input class="w-full p-2 border border-green-300 rounded bg-white" type="date">
+                    </div>
+                    <button class="action-button"
+                            onclick="if(confirm('Confirmez-vous la clôture définitive du projet ? Le statut passera en GARANTIE.')) { alert('Projet clôturé avec succès. Passage en mode GARANTIE.'); }"
+                            style="background-color: #166534;">
+                        Valider la Clôture et Passer en Garantie
+                    </button>
+                </div>
+            </div>
+
+            <div class="section-card">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Synthèse du BTE et Suivi du Réalisé</h3>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Répartition des dépenses</h4>
+                <div class="overflow-x-auto mb-6">
+                    <table class="budget-table">
+                        <thead>
+                        <tr>
+                            <th class="align-bottom" rowspan="2">Postes de coûts</th>
+                            <th class="text-center" colspan="2">BTE</th>
+                            <th class="text-center" colspan="2">Réalisé</th>
+                            <th class="text-center" colspan="2">Déboursé du devis commercial</th>
+                            <th class="text-center" colspan="2">Écart (Réalisé vs BTE)</th>
+                        </tr>
+                        <tr>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                            <th>Montant €</th>
+                            <th>% CA</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>ST MOYEN</td>
+                            <td class="bg-input-red"><input type="text" value="15,000.00"></td>
+                            <td class="calculated">15.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="16,500.00"></td>
+                            <td class="calculated">16.5%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="14,000.00"></td>
+                            <td class="calculated">14.0%</td>
+                            <td class="calculated">-1,500.00 €</td>
+                            <td class="calculated">-1.5%</td>
+                        </tr>
+                        <tr>
+                            <td>ST COMPETENCE</td>
+                            <td class="bg-input-red"><input type="text" value="10,000.00"></td>
+                            <td class="calculated">10.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="9,500.00"></td>
+                            <td class="calculated">9.5%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="11,000.00"></td>
+                            <td class="calculated">11.0%</td>
+                            <td class="calculated">500.00 €</td>
+                            <td class="calculated">0.5%</td>
+                        </tr>
+                        <tr>
+                            <td>MAIN D'OEUVRE</td>
+                            <td class="bg-input-red"><input type="text" value="25,000.00"></td>
+                            <td class="calculated">25.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="26,000.00"></td>
+                            <td class="calculated">26.0%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="25,000.00"></td>
+                            <td class="calculated">25.0%</td>
+                            <td class="calculated">-1,000.00 €</td>
+                            <td class="calculated">-1.0%</td>
+                        </tr>
+                        <tr>
+                            <td>FOURNITURES</td>
+                            <td class="bg-input-red"><input type="text" value="30,000.00"></td>
+                            <td class="calculated">30.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="29,000.00"></td>
+                            <td class="calculated">29.0%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="32,000.00"></td>
+                            <td class="calculated">32.0%</td>
+                            <td class="calculated">1,000.00 €</td>
+                            <td class="calculated">1.0%</td>
+                        </tr>
+                        <tr>
+                            <td>MATERIEL</td>
+                            <td class="bg-input-red"><input type="text" value="5,000.00"></td>
+                            <td class="calculated">5.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="5,500.00"></td>
+                            <td class="calculated">5.5%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="5,000.00"></td>
+                            <td class="calculated">5.0%</td>
+                            <td class="calculated">-500.00 €</td>
+                            <td class="calculated">-0.5%</td>
+                        </tr>
+                        <tr>
+                            <td>ETUDES TECHNIQUES</td>
+                            <td class="bg-input-red"><input type="text" value="2,000.00"></td>
+                            <td class="calculated">2.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="2,000.00"></td>
+                            <td class="calculated">2.0%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="2,000.00"></td>
+                            <td class="calculated">2.0%</td>
+                            <td class="calculated">0.00 €</td>
+                            <td class="calculated">0.0%</td>
+                        </tr>
+                        <tr>
+                            <td>AUTRES DEPENSES</td>
+                            <td class="bg-input-red"><input type="text" value="1,000.00"></td>
+                            <td class="calculated">1.0%</td>
+                            <td class="bg-input-yellow"><input type="text" value="1,200.00"></td>
+                            <td class="calculated">1.2%</td>
+                            <td><input class="bg-gray-100" readonly type="text" value="1,000.00"></td>
+                            <td class="calculated">1.0%</td>
+                            <td class="calculated">-200.00 €</td>
+                            <td class="calculated">-0.2%</td>
+                        </tr>
+                        </tbody>
+                        <tfoot class="font-bold">
+                        <tr class="border-t-2 border-gray-300">
+                            <td>Total déboursé</td>
+                            <td class="calculated">88,000.00 €</td>
+                            <td class="calculated">88.0%</td>
+                            <td class="calculated">89,700.00 €</td>
+                            <td class="calculated">89.7%</td>
+                            <td class="calculated">90,000.00 €</td>
+                            <td class="calculated">90.0%</td>
+                            <td class="calculated">-1,700.00 €</td>
+                            <td class="calculated">-1.7%</td>
+                        </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Marge Brute</h4>
+                <div class="overflow-x-auto mb-6">
+                    <table class="budget-table">
+                        <thead>
+                        <tr>
+                            <th></th>
+                            <th class="text-center">BTE</th>
+                            <th class="text-center">Réalisé</th>
+                            <th class="text-center">Devis Commercial</th>
+                            <th class="text-center">Écart (Réalisé vs BTE)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Prix de vente (€)</td>
+                            <td><input class="bg-gray-100 text-center" readonly type="text" value="100,000.00">
+                            </td>
+                            <td><input class="bg-gray-100 text-center" readonly type="text" value="100,000.00">
+                            </td>
+                            <td><input class="bg-gray-100 text-center" readonly type="text" value="100,000.00">
+                            </td>
+                            <td class="calculated text-center">0.00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Marge brute (€)</td>
+                            <td class="calculated text-center">12,000.00 €</td>
+                            <td class="calculated text-center">10,300.00 €</td>
+                            <td class="calculated text-center">10,000.00 €</td>
+                            <td class="calculated text-center">-1,700.00 €</td>
+                        </tr>
+                        <tr>
+                            <td>Marge brute (%)</td>
+                            <td class="calculated text-center">12.0%</td>
+                            <td class="calculated text-center">10.3%</td>
+                            <td class="calculated text-center">10.0%</td>
+                            <td class="calculated text-center">-1.7%</td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h4 class="text-lg font-semibold text-gray-700 mb-3 border-b pb-2">Versions du BTE</h4>
+                <div class="bte-versions-grid">
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT du marché signé :</label>
+                            <input class="bg-input-yellow" readonly type="text" value="100,000.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge commerciale = BUDGET INI :</label>
+                            <input class="bg-input-yellow" readonly type="text" value="10.0%">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Elements constitutifs de la mise à jour:</label>
+                            <textarea
+                                class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-red-500 focus:ring-red-500 sm:text-sm"
+                                rows="2">Bilan fin de chantier</textarea>
+                        </div>
+                    </div>
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT BUDGET VLD précédent :</label>
+                            <input class="bg-input-red" type="text" value="88,000.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge BUDGET VLD précédent :</label>
+                            <input class="bg-input-red" type="text" value="12.0%">
+                        </div>
+                    </div>
+                    <div class="bte-version-col">
+                        <div class="budget-form-item">
+                            <label>Montant HT Réalisé Final:</label>
+                            <input class="bg-input-yellow" readonly type="text" value="89,700.00 €">
+                        </div>
+                        <div class="budget-form-item">
+                            <label>Marge Brute Réalisée:</label>
+                            <input class="bg-input-yellow" readonly type="text" value="10.3%">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    } @else {
+
+    }
+</div>

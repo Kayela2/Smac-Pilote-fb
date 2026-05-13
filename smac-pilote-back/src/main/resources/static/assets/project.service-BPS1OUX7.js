@@ -1,0 +1,1 @@
+import{a as t}from"./index-D4oM6lO3.js";const o={getProjects(e){return t.get("/api/v1/project/get/all",{params:e})},getProject(e){return t.get(`/api/v1/project/get/id/${e}`)},getProjectStakeholders(e){return t.get(`/api/v1/project/get/${e}/stake-holders-2`)}};export{o as p};

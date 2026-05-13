@@ -1,0 +1,51 @@
+{
+	"data": [
+		{
+			"codeOTP": 102,
+			"name": "Projet 1",
+			"team": "Team 1",
+			"client": "Client 1",
+			"address": "Address 1",
+			"progress": 30.75,
+			"status": "IN_PROGRESS"
+		},
+		{
+			"codeOTP": 103,
+			"name": "Projet 2",
+			"team": "Team 2",
+			"client": "Client 2",
+			"address": "Address 2",
+			"progress": 72.5,
+			"status": "IN_PROGRESS"
+		},
+		{
+			"codeOTP": 104,
+			"name": "Projet 3",
+			"team": "Team 3",
+			"client": "Client 3",
+			"address": "Address 3",
+			"progress": 27.5,
+			"status": "PLANNED"
+		},
+		{
+			"codeOTP": 105,
+			"name": "Projet 4",
+			"team": "Team 4",
+			"client": "Client 4",
+			"address": "Address 4",
+			"progress": 100.0,
+			"status": "COMPLETE"
+		},
+		{
+			"codeOTP": 106,
+			"name": "Projet 5",
+			"team": "Team 5",
+			"client": "Client 5",
+			"address": "Address 5",
+			"progress": 0.0,
+			"status": "NOT_STARTED"
+		}
+	],
+	"message": "Projects created successfully",
+	"type": "SUCCESS"
+}

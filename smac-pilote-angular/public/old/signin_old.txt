@@ -1,0 +1,236 @@
+import {ChangeDetectionStrategy, ChangeDetectorRef, Component, DOCUMENT, inject, OnInit} from '@angular/core';
+import {FormBuilder, FormGroup, ReactiveFormsModule, Validators} from '@angular/forms';
+import {Router} from '@angular/router';
+import {NgOptimizedImage} from '@angular/common';
+import {HttpErrorResponse} from '@angular/common/http';
+import {firstValueFrom} from 'rxjs';
+import { GlobalVariables } from '../../core/global.variables';
+import { UserPhoto } from '../../core/models/app.model';
+import { AuthRequest } from '../../core/models/app.request';
+import { AuthResponse, Responses } from '../../core/models/app.responses';
+import { AppRoutePaths } from '../../core/models/app.types';
+import { AuthService } from '../../core/services/auth/auth.service';
+import { UserService } from '../../core/services/user/user.service';
+
+@Component({
+    selector: 'app-signin',
+    imports: [
+        ReactiveFormsModule,
+        NgOptimizedImage
+    ],
+    templateUrl: './signin.html',
+    styleUrl: './signin.scss',
+    changeDetection: ChangeDetectionStrategy.OnPush
+})
+export class Signin implements OnInit {
+
+    private router: Router = inject(Router);
+    private cd = inject(ChangeDetectorRef, {optional: false})
+    private authService = inject(AuthService);
+    private userService = inject(UserService);
+    private global = inject(GlobalVariables);
+    private fb = inject(FormBuilder);
+    private document: Document = inject(DOCUMENT);
+    protected authForm!: FormGroup;
+
+    private togglePasswordBtn = viewChild<ElementRef<HTMLButtonElement>>('togglePasswordBtn');
+    private passwordInput = viewChild<ElementRef<HTMLInputElement>>('passwordInput');
+    private eyeIcon = viewChild<ElementRef<HTMLElement>>('eyeIcon');
+    private eyeOffIcon = viewChild<ElementRef<HTMLElement>>('eyeOffIcon');
+
+    private loginForm = viewChild<ElementRef<HTMLFormElement>>('loginForm');
+    private connectionLight = viewChild<ElementRef<HTMLElement>>('connectionLight');
+    private loginBtn = viewChild<ElementRef<HTMLButtonElement>>('loginBtn');
+
+    private supportModal = viewChild<ElementRef<HTMLElement>>('supportModal');
+    private closeModalBtn = viewChild<ElementRef<HTMLButtonElement>>('closeModalBtn');
+    private forgotPasswordLink = viewChild<ElementRef<HTMLButtonElement>>('forgotPasswordButton');
+    private connectionIssueLink = viewChild<ElementRef<HTMLButtonElement>>('connectionIssueButton');
+
+    private modalTitle = viewChild<ElementRef<HTMLElement>>('modalTitle');
+    private modalMessage = viewChild<ElementRef<HTMLElement>>('modalMessage');
+
+    ngOnInit(): void {
+        this.authForm = this.fb.group({
+            matricule: ['', Validators.required],
+            password: ['', Validators.required]
+        });
+        this.setupPasswordToggle();
+        this.setupLogin();
+        this.setupModals();
+    }
+
+    setupPasswordToggle() {
+        const passwordInput = this.passwordInput();
+
+        if (passwordInput) {
+            passwordInput.nativeElement.addEventListener('input', () => {
+                if (this.password?.value.length > 0) {
+                    this.togglePasswordBtn()?.nativeElement.classList.remove('hidden');
+                } else {
+                    this.togglePasswordBtn()?.nativeElement.classList.add('hidden');
+                }
+            });
+            this.togglePasswordBtn()?.nativeElement.addEventListener('click', () => {
+                const isPassword = passwordInput?.nativeElement.type === 'password';
+                passwordInput.nativeElement.type = isPassword ? 'text' : 'password';
+
+                if (isPassword) {
+                    this.eyeIcon()?.nativeElement.classList.add('hidden');
+                    this.eyeOffIcon()?.nativeElement.classList.remove('hidden');
+                } else {
+                    this.eyeIcon()?.nativeElement.classList.remove('hidden');
+                    this.eyeOffIcon()?.nativeElement.classList.add('hidden');
+                }
+            });
+        }
+    }
+
+    setupLogin() {
+        const loginBtn = this.loginBtn();
+
+        if (loginBtn)
+            this.loginForm()?.nativeElement.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const matricule = this.matricule?.value;
+                const motDePasse = this.password?.value;
+
+                if (matricule && motDePasse) {
+                    // Afficher le loader dans le bouton
+                    const originalText = loginBtn.nativeElement.innerHTML;
+                    loginBtn.nativeElement.innerHTML = '<span class="btn-loader"></span>';
+                    loginBtn?.nativeElement.classList.add('btn-loading');
+
+                    try {
+                        const response = await this.authenticate({login: matricule, password: motDePasse})
+
+                        if (response.type != 'SUCCESS') throw new Error('Identifiants invalides');
+
+                        const data = response.data as AuthResponse;
+
+                        sessionStorage.setItem('authToken', data.token);
+                        sessionStorage.setItem('lastName', data.user.lastName);
+                        sessionStorage.setItem('firstName', data.user.firstName);
+                        sessionStorage.setItem('matricule', String(data.user.matricule));
+                        sessionStorage.setItem('role', data.user.role);
+
+                        this.global.userProfile = data.user;
+
+                        this.userService.getUserPhoto(data.user.matricule).subscribe({
+                            next: (response: UserPhoto) => sessionStorage.setItem('profile-picture', <string>response?.profilePicture),
+                            error: (err: HttpErrorResponse) => console.error('error: ', {status: err.status, message: err.message})
+                        });
+                        // window.userRole = {level: data.user.role};
+                        // AppRouter.userRolePromise = Promise.resolve(window.userRole);
+
+                        if (data.user.role === 'ADMIN' || 'Users') {
+                            this.navigate('dashboard');
+                        } else {
+                            // AppRouter.navigate('/subscription'); période de souscription terminée depuis le 7/11/2025.
+                            this.forcedLogout();
+                            this.matricule.setValue("");
+                            this.password.setValue("");
+
+                            this.openModal(
+                                'Souscription terminée',
+                                `
+                                    <div class="text-left">
+                                        <p class="text-gray-700 leading-relaxed">
+                                            La période de <strong>souscription en ligne au PEG SMAC 2025</strong> est <span class="text-red-600 font-bold">terminée</span>.<br><br>
+                                            L'accès à la plateforme est désormais réservé aux <strong>administrateurs</strong>.
+                                        </p>
+                                    </div>
+                                `
+                            );
+
+                        }
+                    } catch (err) {
+                        this.connectionLight()?.nativeElement.classList.remove('bg-gray-400', 'bg-green-500');
+                        this.connectionLight()?.nativeElement.classList.add('bg-red-500');
+                        this.connectionLight()?.nativeElement.setAttribute('title', 'Erreur de connexion');
+                        this.openModal('Erreur de connexion', "Matricule ou mot de passe incorrect. Veuillez réessayer.");
+                    } finally {
+                        loginBtn.nativeElement.innerHTML = originalText;
+                        loginBtn.nativeElement.classList.remove('btn-loading');
+                    }
+                } else {
+                    this.connectionLight()?.nativeElement.classList.remove('bg-gray-400', 'bg-green-500');
+                    this.connectionLight()?.nativeElement.classList.add('bg-red-500');
+                    this.connectionLight()?.nativeElement.setAttribute('title', 'Erreur de connexion');
+                    this.openModal('Champs requis', 'Veuillez renseigner votre matricule et votre mot de passe pour continuer.');
+                }
+            });
+    }
+
+    setupModals() {
+        const closeModal = () => {
+            this.supportModal()?.nativeElement.classList.add('hidden');
+        };
+
+        this.forgotPasswordLink()?.nativeElement.addEventListener('click', (e) => {
+            e.preventDefault();
+            this.openModal(
+                'Récupération de mot de passe',
+                "Votre matricule et votre mot de passe figurent sur le document qui vous a été envoyé à votre domicile par courrier. Merci de consulter ce document pour retrouver ces informations nécessaires à votre connexion."
+            );
+        });
+
+        this.connectionIssueLink()?.nativeElement.addEventListener('click', (e) => {
+            e.preventDefault();
+            this.openModal(
+                'Aide à la connexion',
+                "Si vous rencontrez des difficultés pour vous connecter, veuillez contacter la GRH de votre agence SMAC ou par email à <a href=\"mailto:RH@smac-sa.com\" class=\"text-blue-600 underline\">RH@smac-sa.com</a>."
+            );
+        });
+
+        this.closeModalBtn()?.nativeElement.addEventListener('click', closeModal);
+
+        this.supportModal()?.nativeElement.addEventListener('click', (e) => {
+            if (e.target === this.supportModal()?.nativeElement) {
+                closeModal();
+            }
+        });
+    }
+
+    forcedLogout() {
+        sessionStorage.clear();
+        // window.userRole = null;
+        // AppRouter.navigate("/"); on néttoye le formulaire nous même !
+    }
+
+    openModal(title: string, message: string) {
+        const modalTitle = this.modalTitle();
+        const modalMessage = this.modalMessage();
+
+        if (modalTitle && modalMessage) {
+            modalTitle.nativeElement.textContent = title;
+            modalMessage.nativeElement.innerHTML = message;
+            this.supportModal()?.nativeElement.classList.remove('hidden');
+        }
+    }
+
+    forceLogout() {
+        sessionStorage.clear();
+        this.navigate('/');
+    }
+
+    async cleanup() {
+        document.body.style = '';
+    }
+
+    navigate(path: AppRoutePaths): void {
+        this.router.navigate([`/${path}`]).then(r => console.log('path: ', path, 'navigated', r));
+    }
+
+    get matricule() {
+        return this.authForm.get('matricule')
+    }
+
+    get password() {
+        return this.authForm.get('password')
+    }
+
+    async authenticate(authRequest: AuthRequest): Promise<Responses> {
+        return firstValueFrom(this.authService.authenticate(authRequest));
+    }
+}

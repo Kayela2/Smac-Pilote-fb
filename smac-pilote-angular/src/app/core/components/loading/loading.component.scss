@@ -1,0 +1,57 @@
+//:host-context(cdk-loading) {
+//  border: none rgba(255, 255, 255, 0);
+//}
+//
+//:host-context(cdk-dialog-container) {
+//  border: none rgba(255, 255, 255, 0);
+//}
+//
+//div {
+//  border: none rgba(255, 255, 255, 0);
+//}
+
+/*
+*:focus {
+    outline: none;
+}
+
+.spinner-container {
+    border: none rgba(255, 255, 255, 0);
+
+    &:focus {
+        outline: none;
+        border: none;
+    }
+
+    &:focus-visible {
+        outline: none;
+        border: none;
+    }
+
+    &:-moz-focusring {
+        border: none;
+    }
+
+    .loading-spinner:focus {
+        outline: none;
+    }
+
+    //position: absolute;
+    //top: 50%;
+    //left: 50%;
+    //transform: translate(-50%, -50%);
+}
+*/
+
+div:focus-visible { outline: none; }
+img:focus-visible { outline: none; }
+
+div:focus { outline: none; }
+img:focus { outline: none; }
+
+div:focus-within { outline: none; }
+img:focus-within { outline: none; }
+
+div[role="dialog"]:focus { outline: none !important; }
+div[role="dialog"]:focus-visible { outline: none !important; }
+div[role="dialog"]:focus-within { outline: none !important; }

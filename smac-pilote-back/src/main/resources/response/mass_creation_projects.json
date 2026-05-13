@@ -1,0 +1,1362 @@
+{
+	"data": {
+		"message": "Project with given codeOTP 102 already exist",
+		"cause": null,
+		"localizedMessage": "Project with given codeOTP 102 already exist",
+		"stackTrace": [
+			{
+				"classLoaderName": null,
+				"className": "io.smac.smacpilote.service.impl.ProjectServiceImpl",
+				"fileName": "ProjectServiceImpl.kt",
+				"lineNumber": 32,
+				"methodName": "create",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "io.smac.smacpilote.service.impl.ProjectServiceImpl",
+				"fileName": "ProjectServiceImpl.kt",
+				"lineNumber": 55,
+				"methodName": "create",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "io.smac.smacpilote.controller.ProjectController",
+				"fileName": "ProjectController.kt",
+				"lineNumber": 50,
+				"methodName": "create",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "jdk.internal.reflect.DirectMethodHandleAccessor",
+				"fileName": "DirectMethodHandleAccessor.java",
+				"lineNumber": 103,
+				"methodName": "invoke",
+				"moduleName": "java.base",
+				"moduleVersion": "21.0.10",
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "java.lang.reflect.Method",
+				"fileName": "Method.java",
+				"lineNumber": 580,
+				"methodName": "invoke",
+				"moduleName": "java.base",
+				"moduleVersion": "21.0.10",
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "kotlin.reflect.jvm.internal.calls.CallerImpl$Method",
+				"fileName": "CallerImpl.kt",
+				"lineNumber": 97,
+				"methodName": "callMethod",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Instance",
+				"fileName": "CallerImpl.kt",
+				"lineNumber": 113,
+				"methodName": "call",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "kotlin.reflect.jvm.internal.KCallableImpl",
+				"fileName": "KCallableImpl.kt",
+				"lineNumber": 250,
+				"methodName": "callDefaultMethod$kotlin_reflection",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "kotlin.reflect.jvm.internal.KCallableImpl",
+				"fileName": "KCallableImpl.kt",
+				"lineNumber": 155,
+				"methodName": "callBy",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.method.support.InvocableHandlerMethod$KotlinDelegate",
+				"fileName": "InvocableHandlerMethod.java",
+				"lineNumber": 330,
+				"methodName": "invokeFunction",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.method.support.InvocableHandlerMethod",
+				"fileName": "InvocableHandlerMethod.java",
+				"lineNumber": 250,
+				"methodName": "doInvoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.method.support.InvocableHandlerMethod",
+				"fileName": "InvocableHandlerMethod.java",
+				"lineNumber": 184,
+				"methodName": "invokeForRequest",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod",
+				"fileName": "ServletInvocableHandlerMethod.java",
+				"lineNumber": 117,
+				"methodName": "invokeAndHandle",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+				"fileName": "RequestMappingHandlerAdapter.java",
+				"lineNumber": 934,
+				"methodName": "invokeHandlerMethod",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter",
+				"fileName": "RequestMappingHandlerAdapter.java",
+				"lineNumber": 853,
+				"methodName": "handleInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter",
+				"fileName": "AbstractHandlerMethodAdapter.java",
+				"lineNumber": 86,
+				"methodName": "handle",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.DispatcherServlet",
+				"fileName": "DispatcherServlet.java",
+				"lineNumber": 963,
+				"methodName": "doDispatch",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.DispatcherServlet",
+				"fileName": "DispatcherServlet.java",
+				"lineNumber": 866,
+				"methodName": "doService",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.FrameworkServlet",
+				"fileName": "FrameworkServlet.java",
+				"lineNumber": 1000,
+				"methodName": "processRequest",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.FrameworkServlet",
+				"fileName": "FrameworkServlet.java",
+				"lineNumber": 903,
+				"methodName": "doPost",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "jakarta.servlet.http.HttpServlet",
+				"fileName": "HttpServlet.java",
+				"lineNumber": 649,
+				"methodName": "service",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.servlet.FrameworkServlet",
+				"fileName": "FrameworkServlet.java",
+				"lineNumber": 874,
+				"methodName": "service",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "jakarta.servlet.http.HttpServlet",
+				"fileName": "HttpServlet.java",
+				"lineNumber": 710,
+				"methodName": "service",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 128,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.websocket.server.WsFilter",
+				"fileName": "WsFilter.java",
+				"lineNumber": 53,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 110,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CompositeFilter$VirtualFilterChain",
+				"fileName": "CompositeFilter.java",
+				"lineNumber": 108,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.FilterChainProxy",
+				"fileName": "FilterChainProxy.java",
+				"lineNumber": 235,
+				"methodName": "lambda$doFilterInternal$3",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 493,
+				"methodName": "lambda$wrap$1",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 354,
+				"methodName": "lambda$wrap$1",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 86,
+				"methodName": "lambda$wrapSecured$0",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 132,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.access.intercept.AuthorizationFilter",
+				"fileName": "AuthorizationFilter.java",
+				"lineNumber": 101,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.access.ExceptionTranslationFilter",
+				"fileName": "ExceptionTranslationFilter.java",
+				"lineNumber": 126,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.access.ExceptionTranslationFilter",
+				"fileName": "ExceptionTranslationFilter.java",
+				"lineNumber": 120,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.session.SessionManagementFilter",
+				"fileName": "SessionManagementFilter.java",
+				"lineNumber": 132,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.session.SessionManagementFilter",
+				"fileName": "SessionManagementFilter.java",
+				"lineNumber": 86,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.authentication.AnonymousAuthenticationFilter",
+				"fileName": "AnonymousAuthenticationFilter.java",
+				"lineNumber": 100,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter",
+				"fileName": "SecurityContextHolderAwareRequestFilter.java",
+				"lineNumber": 181,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.savedrequest.RequestCacheAwareFilter",
+				"fileName": "RequestCacheAwareFilter.java",
+				"lineNumber": 63,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "io.smac.smacpilote.config.JwtAuthenticationFilter",
+				"fileName": "JwtAuthenticationFilter.kt",
+				"lineNumber": 71,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.authentication.logout.LogoutFilter",
+				"fileName": "LogoutFilter.java",
+				"lineNumber": 110,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.authentication.logout.LogoutFilter",
+				"fileName": "LogoutFilter.java",
+				"lineNumber": 96,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CorsFilter",
+				"fileName": "CorsFilter.java",
+				"lineNumber": 91,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.header.HeaderWriterFilter",
+				"fileName": "HeaderWriterFilter.java",
+				"lineNumber": 90,
+				"methodName": "doHeadersAfter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.header.HeaderWriterFilter",
+				"fileName": "HeaderWriterFilter.java",
+				"lineNumber": 75,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.context.SecurityContextHolderFilter",
+				"fileName": "SecurityContextHolderFilter.java",
+				"lineNumber": 82,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.context.SecurityContextHolderFilter",
+				"fileName": "SecurityContextHolderFilter.java",
+				"lineNumber": 69,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter",
+				"fileName": "WebAsyncManagerIntegrationFilter.java",
+				"lineNumber": 62,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 231,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.session.DisableEncodeUrlFilter",
+				"fileName": "DisableEncodeUrlFilter.java",
+				"lineNumber": 42,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 244,
+				"methodName": "wrapFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 337,
+				"methodName": "lambda$wrap$0",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 228,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain",
+				"fileName": "ObservationFilterChainDecorator.java",
+				"lineNumber": 141,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.FilterChainProxy",
+				"fileName": "FilterChainProxy.java",
+				"lineNumber": 237,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.web.FilterChainProxy",
+				"fileName": "FilterChainProxy.java",
+				"lineNumber": 195,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CompositeFilter$VirtualFilterChain",
+				"fileName": "CompositeFilter.java",
+				"lineNumber": 113,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.ServletRequestPathFilter",
+				"fileName": "ServletRequestPathFilter.java",
+				"lineNumber": 52,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CompositeFilter$VirtualFilterChain",
+				"fileName": "CompositeFilter.java",
+				"lineNumber": 113,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CompositeFilter",
+				"fileName": "CompositeFilter.java",
+				"lineNumber": 74,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy",
+				"fileName": "WebSecurityConfiguration.java",
+				"lineNumber": 317,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.DelegatingFilterProxy",
+				"fileName": "DelegatingFilterProxy.java",
+				"lineNumber": 355,
+				"methodName": "invokeDelegate",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.DelegatingFilterProxy",
+				"fileName": "DelegatingFilterProxy.java",
+				"lineNumber": 272,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.RequestContextFilter",
+				"fileName": "RequestContextFilter.java",
+				"lineNumber": 100,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.FormContentFilter",
+				"fileName": "FormContentFilter.java",
+				"lineNumber": 93,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.ServerHttpObservationFilter",
+				"fileName": "ServerHttpObservationFilter.java",
+				"lineNumber": 110,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.CharacterEncodingFilter",
+				"fileName": "CharacterEncodingFilter.java",
+				"lineNumber": 199,
+				"methodName": "doFilterInternal",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.springframework.web.filter.OncePerRequestFilter",
+				"fileName": "OncePerRequestFilter.java",
+				"lineNumber": 116,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.ApplicationFilterChain",
+				"fileName": "ApplicationFilterChain.java",
+				"lineNumber": 107,
+				"methodName": "doFilter",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.StandardWrapperValve",
+				"fileName": "StandardWrapperValve.java",
+				"lineNumber": 165,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.StandardContextValve",
+				"fileName": "StandardContextValve.java",
+				"lineNumber": 77,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.authenticator.AuthenticatorBase",
+				"fileName": "AuthenticatorBase.java",
+				"lineNumber": 492,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.StandardHostValve",
+				"fileName": "StandardHostValve.java",
+				"lineNumber": 113,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.valves.ErrorReportValve",
+				"fileName": "ErrorReportValve.java",
+				"lineNumber": 83,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.core.StandardEngineValve",
+				"fileName": "StandardEngineValve.java",
+				"lineNumber": 72,
+				"methodName": "invoke",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.catalina.connector.CoyoteAdapter",
+				"fileName": "CoyoteAdapter.java",
+				"lineNumber": 341,
+				"methodName": "service",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.coyote.http11.Http11Processor",
+				"fileName": "Http11Processor.java",
+				"lineNumber": 397,
+				"methodName": "service",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.coyote.AbstractProcessorLight",
+				"fileName": "AbstractProcessorLight.java",
+				"lineNumber": 63,
+				"methodName": "process",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.coyote.AbstractProtocol$ConnectionHandler",
+				"fileName": "AbstractProtocol.java",
+				"lineNumber": 903,
+				"methodName": "process",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.util.net.NioEndpoint$SocketProcessor",
+				"fileName": "NioEndpoint.java",
+				"lineNumber": 1779,
+				"methodName": "doRun",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.util.net.SocketProcessorBase",
+				"fileName": "SocketProcessorBase.java",
+				"lineNumber": 52,
+				"methodName": "run",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.util.threads.ThreadPoolExecutor",
+				"fileName": "ThreadPoolExecutor.java",
+				"lineNumber": 946,
+				"methodName": "runWorker",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker",
+				"fileName": "ThreadPoolExecutor.java",
+				"lineNumber": 480,
+				"methodName": "run",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": "app",
+				"className": "org.apache.tomcat.util.threads.TaskThread$WrappingRunnable",
+				"fileName": "TaskThread.java",
+				"lineNumber": 57,
+				"methodName": "run",
+				"moduleName": null,
+				"moduleVersion": null,
+				"nativeMethod": false
+			},
+			{
+				"classLoaderName": null,
+				"className": "java.lang.Thread",
+				"fileName": "Thread.java",
+				"lineNumber": 1583,
+				"methodName": "run",
+				"moduleName": "java.base",
+				"moduleVersion": "21.0.10",
+				"nativeMethod": false
+			}
+		],
+		"suppressed": []
+	},
+	"message": "Message -> Project with given codeOTP 102 already exist \nCause -> null",
+	"type": "ERROR"
+}
