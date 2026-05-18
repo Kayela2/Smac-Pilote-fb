@@ -39,6 +39,9 @@ out/
 ### Claude Code ###
 .claude/
 
+### Local data ###
+.data/
+
 ### Kotlin ###
 .kotlin
 .idea/*
