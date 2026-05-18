@@ -1,6 +1,0 @@
-{
-	"status": 500,
-	"error": "Internal Server Error",
-	"cause": null,
-	"message": "No static resource api/v1/projects/create/mass for request '/api/v1/projects/create/mass'."
-}

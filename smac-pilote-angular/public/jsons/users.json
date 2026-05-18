@@ -1,7 +1,0 @@
-[
-    {"id": 1, "matricule": 10001, "password": "pass01", "lastName": "Admin", "firstName": "Sudo", "role": "ADMIN"},
-    {"id": 2, "matricule": 10002, "password": "pass02", "lastName": "NDUWARUGIRA", "firstName": "Bruno", "role": "USER"},
-    {"id": 3, "matricule": 10003, "password": "pass03", "lastName": "Dupont", "firstName": "Pierre", "role": "USER"},
-    {"id": 4, "matricule": 10004, "password": "pass04", "lastName": "Mignon", "firstName": "Léa", "role": "USER"},
-    {"id": 5, "matricule": 10005, "password": "pass05", "lastName": "LaFontaine", "firstName": "Jean", "role": "USER"}
-]

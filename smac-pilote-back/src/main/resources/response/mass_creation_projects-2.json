@@ -1,5 +1,0 @@
-{
-	"status": 403,
-	"error": "Invalid or expired JWT token",
-	"message": "Invalid or expired JWT token"
-}
